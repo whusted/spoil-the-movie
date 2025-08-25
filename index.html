@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spoil the Movie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><a href="/" style="text-decoration: none; color: inherit;">🎬 Spoil the Movie</a></h1>
+            <p>Bruce Willis was dead the whole time</p>
+        </header>
+
+        <main>
+            <form id="movieForm">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="movieInput" 
+                        placeholder="Enter movie title..." 
+                        maxlength="40"
+                        required
+                    >
+                    <button type="submit" id="spoilButton">
+                        Spoil It!
+                    </button>
+                </div>
+            </form>
+
+            <div id="loadingSpinner" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Generating spoilers...</p>
+            </div>
+
+            <div id="spoilerResult" class="spoiler-result hidden">
+                <div id="spoilerContent"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Warning: This app will completely ruin movies for you. Use responsibly.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
